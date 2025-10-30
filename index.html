@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bay word - issue 003 (print edition)</title>
+  <style>
+    @page {
+      margin: 1.5cm;
+      size: letter;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      color: #000;
+      line-height: 1.6;
+      font-size: 11pt;
+      background: white;
+    }
+
+    .container {
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Cover page */
+    .cover-page {
+      page-break-after: always;
+      text-align: center;
+      padding-top: 3cm;
+    }
+
+    .cover-page img {
+      max-width: 80%;
+      max-height: 15cm;
+      margin-bottom: 1cm;
+    }
+
+    .cover-page h1 {
+      font-size: 36pt;
+      font-weight: 300;
+      color: #ff4444;
+      margin-bottom: 0.5cm;
+      letter-spacing: 0.1em;
+    }
+
+    .cover-page .issue-info {
+      font-size: 12pt;
+      color: #666;
+      margin-top: 1cm;
+    }
+
+    /* Article styles */
+    .article {
+      margin-bottom: 2cm;
+      page-break-inside: avoid;
+    }
+
+    .article.page-break {
+      page-break-before: always;
+    }
+
+    .article h2 {
+      font-size: 14pt;
+      font-weight: bold;
+      margin-bottom: 0.3cm;
+      margin-top: 1cm;
+    }
+
+    .article .meta {
+      font-size: 9pt;
+      color: #666;
+      font-style: italic;
+      margin-bottom: 0.5cm;
+    }
+
+    .article p {
+      margin-bottom: 0.4cm;
+      text-align: justify;
+    }
+
+    .article img {
+      max-width: 100%;
+      margin: 0.5cm 0;
+      page-break-inside: avoid;
+    }
+
+    blockquote {
+      border-left: 3pt solid #ff4444;
+      padding-left: 0.5cm;
+      margin: 0.5cm 0 0.5cm 1cm;
+      font-style: italic;
+      color: #333;
+    }
+
+    blockquote footer {
+      font-size: 9pt;
+      color: #999;
+      margin-top: 0.2cm;
+    }
+
+    .ad-box {
+      border: 1pt solid #999;
+      padding: 0.5cm;
+      margin: 0.5cm 0;
+      background: #f9f9f9;
+      page-break-inside: avoid;
+    }
+
+    .ad-box p {
+      margin-bottom: 0.3cm;
+    }
+
+    /* Letters section */
+    .letters-section {
+      page-break-before: always;
+      margin-top: 2cm;
+    }
+
+    .letters-section h3 {
+      font-size: 14pt;
+      font-weight: bold;
+      margin-bottom: 1cm;
+    }
+
+    .letter-space {
+      border: 1pt dashed #ccc;
+      min-height: 4cm;
+      margin-bottom: 1cm;
+      padding: 0.5cm;
+    }
+
+    .letter-space::before {
+      content: "your thoughts:";
+      color: #999;
+      font-size: 9pt;
+      font-style: italic;
+    }
+
+    .blank-page {
+      page-break-before: always;
+      min-height: 20cm;
+    }
+
+    .footer-page {
+      page-break-before: always;
+      text-align: center;
+      padding-top: 8cm;
+    }
+
+    .footer-page p {
+      font-size: 12pt;
+      margin-bottom: 0.5cm;
+    }
+
+    /* Dialog/interview formatting */
+    .dialog p {
+      margin-bottom: 0.3cm;
+    }
+
+    .dialog strong {
+      font-weight: bold;
+    }
+
+    /* Horizontal rule */
+    hr {
+      border: none;
+      border-top: 2pt solid #f0f0f0;
+      margin: 1cm 0;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+      
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Cover Page -->
+    <div class="cover-page">
+      <h1>bay word</h1>
+      <img src="https://i.imgur.com/ZyOOmiX.jpeg" alt="cover image">
+      <div class="issue-info">
+        issue 003<br>
+        october 31, 2025
+      </div>
+    </div>
+
+    <!-- Letter from the Editor -->
+    <article class="article">
+      <h2>letter from the editor</h2>
+      <div class="meta">by sylven razedusk</div>
+      <p>this issue was not printed on an o.g. free speech movement printing press.</p>
+      <p>but check this out:</p>
+      <img src="https://i.imgur.com/TerEfAf.png" alt="printing press" style="max-width: 60%; display: block; margin: 1cm auto;">
+    </article>
+
+    <!-- Stringfoot -->
+    <article class="article">
+      <h2>stringfoot</h2>
+      <div class="meta">by niki</div>
+      <p>every now and then i join a small group of people who wander the streets of san francisco in search of pigeons suffering from "stringfoot", a condition where string (or most often human hair) gets caught around a pigeon's feet. the string will become so tight that their feet will become infected as the string slowly cuts off their toes. the volunteers do this about once a month, and they take their work very seriously.</p>
+      <p>first, someone will stand in a crowd of pigeons, slowly feeding them and looking for a pigeon with especially bad feet. once the target pigeon is close enough and distracted by the frenzy for food, the volunteer will grab them in one sudden motion (you have to see it to believe it), and another person standing nearby will quickly cover their upper body with a sock, and start working to remove the string from their feet. once in the sock (with the end cut off for air circulation), the pigeon stays remarkably calm. depending on how bad the feet are, it can take anywhere from 10 to 30 minutes to treat them, and they very rarely struggle at all during that time. it often feels a lot like surgery, because the string has embedded itself so deep in the pigeon's skin, and the volunteers have to take enormous care to make sure their wounds are cleaned of all debris and properly disinfected.</p>
+      <p>the level of time and attention that goes into saving a single pigeon is remarkable, and i go back whenever i can.</p>
+    </article>
+
+    <!-- Three Questions -->
+    <article class="article">
+      <h2>i suggest asking three questions</h2>
+      <div class="meta">by joshua levy</div>
+      <p>some people act impulsively or don't think about their decisions enough. this is obviously a bad habit.</p>
+      <p>others think about whether each decision moves them toward their goal. this is powerful, but it may also push you to over-optimization as a lifestyle.</p>
+      <p>life is not an optimization problem. self discovery is a journey that never ends. we often work toward a goal, then realize it wasn't actually the solution we thought it was.</p>
+      <p>so how do you balance planning with inherent uncertainty in yourself and in the world?</p>
+      <p>i suggest asking three questions:</p>
+      <p>1. is this in alignment with my goals?<br>
+      2. is this in alignment with who i want to be?<br>
+      3. does this make me feel more expansive?</p>
+      <p>the first is the practical dimension. the second is ethics: your own values. and the third is your feelings or spirit, which may tell you things about yourself your thinking mind doesn't know.</p>
+    </article>
+
+    <!-- Hacker Bible (page break before) -->
+    <article class="article page-break">
+      <h2>excerpt from the hacker bible</h2>
+      <div class="meta">author. selected by twig</div>
+      <img src="https://i.imgur.com/KQkTdc8.png" alt="hacker bible page 1">
+      <img src="https://i.imgur.com/VbWYmez.png" alt="hacker bible page 2">
+    </article>
+
+    <article class="article page-break">
+      <img src="https://i.imgur.com/8H64G04.png" alt="hacker bible page 3">
+      <img src="https://i.imgur.com/fDJyiA3.png" alt="hacker bible page 4">
+      <img src="https://i.imgur.com/bElqJZm.png" alt="hacker bible page 5">
+    </article>
+
+    <!-- Stanford SOP (page break before) -->
+    <article class="article page-break">
+      <h2>statement of purpose stanford draft.docx</h2>
+      <div class="meta">by lauren tham</div>
+      <p>i find learning intrinsically satisfying, but being able to synthesize and apply knowledge to solve a unique problem is indescribably fulfilling for me. i am interested in researching how activity within neurons and circuits encodes internal brain states and influences behavior. my ongoing work in neuroscience and undergraduate research in psychology have inspired me to apply to stanford's phd program in neuroscience to pursue my research interests at the highest level.</p>
+      
+      <p>my undergraduate research experience at uc berkeley includes psychology and entomology, giving me an interdisciplinary perspective that allowed me to pinpoint my specific research interests. in spring and fall of 2023, i worked at dr. keltner's berkeley social interaction lab. there, i conducted a quantitative analysis of psychoactive substances by coding the emotional profiles of psychedelic use. to increase inter-rater reliability, i designed an improved data collection method that better standardized responses. that same year, i designed and conducted independent research for my honors thesis to better understand how emotional states drive decision-making behavior. using psychometrics and behavioral tasks, i validated previous research findings that the emotion of awe had a positive effect on pro-environmental behavior and discovered that this effect was mediated through beliefs in monism. i presented these findings at the berkeley rausser college honors symposium.</p>
+      
+      <p>these two research experiences in psychology deepened my understanding of affective states, experimental design, and statistical analysis. however, these experiences left me curious—what were the neurological mechanisms that were driving these changes in behavior? i realized that i could not answer these questions with psychological research alone, leading me to transition to neuroscience. since insects have been a lifelong curiosity of mine, i was elated to discover that fruit flies (drosophila melanogaster) were model organisms used to study the brain. previously, i had worked with drosophila in entomology labs under dr. peter oboyski and dr. kent daane from 2021 to 2024. though not directly related to neuroscience, my work in entomology reaffirmed my interest in hands-on biological lab work and provided me with transferable skills.</p>
+      
+      <p>these experiences led me to full-time neuroscience research in the liu lab at ucsf, where i was particularly well-prepared to investigate motivated feeding behaviors using d. melanogaster as a model system. this work fueled my soul and confirmed my desire to pursue neuroscience. working under a postdoctoral researcher, i researched the neural circuit that encoded sugar-specific appetite and the metabolic impact of sugar feeding. in d. melanogaster, quantifying changes in response to a high-sugar diet presents difficulties, as flies may weigh less due to reduced feeding. troubleshooting this issue, i standardized a fat body dissection technique to observe changes in lipid droplet morphology independent of body weight fluctuations. furthermore, i developed a method to quantify morphological changes of lipids following dietary manipulation using imagej and rstudio. my adapted technique was adopted throughout the lab. using this method, i found that a 20% high-sugar diet caused a 46% increase in average lipid droplet size within a week.</p>
+      
+      <p>i then investigated homeostatic mechanisms related to protein deprivation, which led to a co-authored manuscript that is currently under revision in science. this research presented novel evidence that phospholipids could serve as hidden nitrogen reservoirs to cope with protein deprivation. to validate these findings, i performed immunostaining experiments on the brain and fat body to identify glial-neuron interactions and quantify the impact of protein deprivation. i also contributed to the submission process by editing the manuscript and planning experiments to address feedback from reviewers.</p>
+      
+      <p>building on this experience, i conducted independent research on how the amino acid glutamine influenced protein satiety behaviors. this project required developing a research plan, self-directed learning, and the ability to troubleshoot, all of which were aspects of research that i found incredibly exciting. using targeted genetic manipulation and brain immunostaining, i examined how neuron-astrocyte interactions modulate protein-specific appetite. i identified genes involved in protein-satiety signaling and confirmed these findings through behavioral assays and amino acid quantification analysis. currently, i am connecting these findings to how astrocytes respond to osmolarity changes using the patch clamp technique. this work was invigorating, reaffirming my goal to obtain a neuroscience phd. i loved the rigorous environment, and i found it deeply rewarding to systematically investigate questions about the brain.</p>
+      
+      <p>beyond research, community outreach and education are important to me, and i took on several teaching and leadership positions at uc berkeley. i worked as a student assistant at the berkeley psychedelic science center (bcsp), where i produced educational content and managed communications. furthermore, i facilitated two undergraduate-led uc berkeley classes—psych 198: psychedelic science and philos 98: to boldly go, the philosophy of star trek"—which involved designing the courses, delivering lectures, and facilitating student discussions. these roles have made me confident in pursuing a career as a professor, as i look forward to both the research and teaching aspects of the field.</p>
+      
+      <p>stanford is undoubtedly my number one choice of graduate school because of its world-class biosciences program. when i attended the bay area metabolism meeting and the neurobiology of drosophila cold spring harbor conference, i had the opportunity to speak with stanford graduate and postdoctoral students about the research they were conducting. this reaffirmed how strongly i wanted to pursue my graduate studies at this specific school and made me excited about contributing to this research myself. in particular, i am passionate about how neurons integrate information to produce behavioral responses, and i find stanford to be a great fit due to the many labs that research this topic. i am especially interested in dr. thomas clandinin's work on visual computation within neural circuits. i also find that my research interests align well with dr. miriam b. goodman's work on proprioception and dr. liqun luo's work on olfactory processing.</p>
+      
+      <p>i am excited about the opportunity to pursue a phd in neuroscience or biology at stanford, a crucial step in my long-term goals. ultimately, i am interested in a lifelong career as a neuroscience professor at a research institution. my current work in neuroscience has been intellectually stimulating, challenging, and above all else, satisfying to my feverish curiosity surrounding the brain. these experiences have unequivocally reinforced my decision to apply to this program, where i am interested in further exploring how neurons encode internal states and shape behavior through both cellular and circuit mechanisms. i look forward to making novel contributions of my own to this wonderful field.</p>
+    </article>
+
+    <!-- Aaron Interviews (page break before) -->
+    <article class="article page-break">
+      <h2>interviewing aaron silverbook twice</h2>
+      <div class="meta">by leah mccuan</div>
+      
+      <div class="dialog">
+        <p style="font-style: italic; color: #666; margin-top: 0.5cm;">episode one: last year</p>
+        
+        <p><strong>leah:</strong> can i ask you 10 questions and then publish ur answers if any are amusing in a thingy that eventually you will receive and be able to stare at alongside other people's stuff?</p>
+        
+        <p><strong>aaron:</strong> sure</p>
+        
+        <p><strong>leah:</strong> yayay, what is your most-fond-of piece of your writing, and under what conditions did you write it?</p>
+        
+        <p><strong>aaron:</strong> uhh i wrote utopia lol while sitting on my bed with my girlfriend who was very inspirational for the main character</p>
+        
+        <p>everything i've written has been in bed with my legs stuck straight out and under blankets with headphones on at like 1am</p>
+        
+        <p>idk i think truth plus is underrated, cause it's a downer</p>
+        
+        <p>i think for the children might be one of my most tightly written stories, and it inspired a bunch more set in that universe</p>
+        
+        <p><strong>leah:</strong> what is your aesthetic take on and history of use with drinkable meals like huel and soylent?</p>
+        
+        <p><strong>aaron:</strong> i mean, strongly pro. when i was a profoundly underperforming 24 year old, i was also basically an ascetic monk. i would feel kinda gleeful figuring out how to get my daily spend down to <$10, and that was...kind of like a guiding aesthetic principle which i also applied to time/attention? soylent seemed awesome, as a way to not be hungry and also not do any thinking whatsoever and also not worry about nutritional completeness</p>
+        
+        <p>now i have greater appreciation for, yknow, conventional food, but at the time it was revolutionary and in-my-culture like nothing else was</p>
+        
+        <p><strong>leah:</strong> also where is truth plus? i don't see it anywhere:o</p>
+        
+        <p><strong>aaron:</strong> strangehorizons.com/fiction/truth</p>
+        
+        <p><strong>leah:</strong> what did your 10 yr old self like doing?</p>
+        
+        <p><strong>aaron:</strong> idk probably legos</p>
+        
+        <p>drawing mazes</p>
+        
+        <p>recruiting people to play in improvised games which had improvised yet very convolved rulesets</p>
+        
+        <p><strong>leah:</strong> what character from a book do you most want to be like?</p>
+        
+        <p><strong>aaron:</strong> old testament god</p>
+        
+        <p><strong>leah:</strong> lots of super-able-to-predict-the-future characters in your writing... have you made any efforts to get better at this?</p>
+        
+        <p><strong>aaron:</strong> there are?</p>
+        
+        <p>uh a little i guess at miri we did some internal calibration training</p>
+        
+        <p>there's also this thing called manifold markets</p>
+        
+        <p>:P</p>
+        
+        <p><strong>leah:</strong> do you have a favorite wall/mural art from around the bay?</p>
+        
+        <p><strong>aaron:</strong> oh i mean, probably mine—i have two japanese wall scrolls that if you read them sequentially indicate something like "wild prosperous abundance gives way to a life of tranquil domesticity"</p>
+        
+        <p>or you can read them left to right and then tranquil domesticity gives way to wild abundance, which i'm also okay with</p>
+        
+        <p><strong>leah:</strong> after this i wish only to know: if you were to establish a clothing line, what would its philosophy be? and then i will leave in peace with full appreciation for your having entertained u.u</p>
+        
+        <p><strong>aaron:</strong> "default clothes", which are fully accepted by society as totally unremarkable and the thing you wear when you want to opt out of all fashion and signaling</p>
+        
+        <hr>
+        
+        <p style="font-style: italic; color: #666; margin-top: 1cm;">episode two: recently</p>
+        
+        <p><strong>leah:</strong> how's life been for you of late?</p>
+        
+        <p><strong>aaron:</strong> what? just how is my life? it's fine. i went to alaska spontaneously. i am seriously considering buying a castle in japan. i could renovate it. i just launched hyperstition which is cool. just finished up my drone propaganda visual.</p>
+        
+        <p>we have a drone that you can attach guns to. and i think some people might not be tracking that these are really easy to make</p>
+        
+        <p>i'll send you the video. many parts are not done. i'll send it to you as long as you don't publish it. in this newsletter.</p>
+        
+        <p>actually when is the newsletter coming out?</p>
+        
+        <p><strong>leah:</strong> oct 31</p>
+        
+        <p><strong>aaron:</strong> that might work out actually.</p>
+        
+        <p><strong>leah:</strong> yeah i love drones.</p>
+        
+        <p><strong>aaron:</strong> that's great. now do you like drones with facial recognition, that can hunt you down through a crowd of people, that have guns attached to them. mario mangione</p>
+        
+        <p><strong>leah:</strong> mario what?</p>
+        
+        <p><strong>aaron:</strong> luigi mangione was the guy who shot that healthcare ceo. and this is a pun because mario and luigi are brothers. have you played the video game?</p>
+        
+        <p><strong>leah:</strong> no i was homeschooled <em>*sounding annoyed*</em></p>
+        
+        <p>what's the occasion for the new coat</p>
+        
+        <p><strong>aaron:</strong> im soft launching it here. see if people like it. idk i have to be fashion conscious. this is a joke. im dressed entirely by women. i don't know what clothes im wearing on a given day. i look down and see i have pants on but they were chosen. by my monogamous girlfriend.</p>
+        
+        <p>cryoprotectants</p>
+        
+        <p>kathrynbaney.com</p>
+        
+        <p><strong>leah:</strong> do you have any final words.</p>
+        
+        <p><strong>aaron:</strong> hey we probably have like 2 years to live. let's be nice to each other. yay everybody.</p>
+        
+        <p><strong>leah:</strong> thanks aaron.</p>
+        
+        <p><strong>aaron:</strong> thanks leah.</p>
+      </div>
+    </article>
+
+    <!-- Ads Section -->
+    <article class="article page-break">
+      <h2>ads</h2>
+      
+      <div class="ad-box">
+        <p><strong>hiring.</strong></p>
+        <p>4 types of people: ml people (pre-training/rl/pretraining), infra (cpus gpus), formal methods (lean4, etc) and roberts control safe ai, program synthesis (solving any problems thru code, dreamcoder)</p>
+        <p>and above all else a competent generalist who will move to the UK to cofound with me</p>
+        <p>-simeon</p>
+      </div>
+      
+      <div class="ad-box">
+        <p><strong>inkhaven softserve</strong></p>
+        <p>1 day. unlimited coffee. your blog post. written.</p>
+        <p>msg benito pace that you want to pay him entry to the grounds</p>
+      </div>
+    </article>
+
+    <!-- Letters to the Editor Section -->
+    <div class="letters-section">
+      <h3>letters to the editor</h3>
+      
+      <div class="letter-space"></div>
+      <div class="letter-space"></div>
+      <div class="letter-space"></div>
+    </div>
+
+    <!-- Blank pages for more letters -->
+    <div class="blank-page"></div>
+    <div class="blank-page"></div>
+
+    <!-- Footer Page -->
+    <div class="footer-page">
+      <p><strong>bay word</strong></p>
+      <p>issue 003, october 31, 2025</p>
+      <p style="margin-top: 2cm;">submit article or ad to next issue</p>
+      <p>lonelymuffin365@gmail.com</p>
+    </div>
+
+  </div>
+</body>
+</html>
